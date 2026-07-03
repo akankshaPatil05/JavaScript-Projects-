@@ -1,0 +1,115 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* Navigation */
+nav {
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: crimson;
+}
+
+/* Main Container */
+.container {
+    width: 450px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Form Fields */
+form p {
+    margin: 20px 0;
+}
+
+label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: none;
+    border-color: crimson;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: crimson;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #a3002d;
+}
+
+/* Result */
+#result {
+    margin-top: 25px;
+    padding: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: green;
+}
+
+/* Weight Guide */
+#weight-guide {
+    margin-top: 30px;
+    padding: 15px;
+    background: #f8f8f8;
+    border-radius: 8px;
+}
+
+#weight-guide h3 {
+    margin-bottom: 15px;
+    color: crimson;
+}
+
+#weight-guide p {
+    margin: 8px 0;
+    font-size: 16px;
+}
